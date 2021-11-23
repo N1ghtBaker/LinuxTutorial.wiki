@@ -1,1 +1,1 @@
-50 most useful commands in Linux to start your journey
+50 useful commands to get you started with your Linux journey. A improved cheat sheet with extra details about each command.

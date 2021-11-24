@@ -1,1 +1,2 @@
-Wiki for Devops. 
+Wiki for Linux users.
+ 

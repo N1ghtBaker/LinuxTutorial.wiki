@@ -1,1 +1,1 @@
-Welcome to the LinuxTutorial wiki!
+Wiki for Devops. 

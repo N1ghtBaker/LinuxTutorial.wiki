@@ -9,11 +9,14 @@
 * One of the most useful commands to know in linux world. The **_man < command >_** will take you to the manual pages for the command you are looking for. As an example, if you want to read more about the command whoami (or any other command) just type: man whoami.  
 * For a beginner the information in the man pages looks quite overwhelming therefore you can install a tool called the tldr that will make a summary of the man pages. To use this command just type tldr < command >
 
+1.
 
-3. asd
+1. 
 
-4. test test
+1. 
 
+1. 
+1. 
 
-5. testng 
+1. 
 

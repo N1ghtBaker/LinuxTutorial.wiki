@@ -10,5 +10,10 @@
 * For a beginner the information in the man pages looks quite overwhelming therefore you can install a tool called the tldr that will make a summary of the man pages. To use this command just type tldr < command >
 
 
-3. 
+3. asd
+
+4. test test
+
+
+5. testng 
 
